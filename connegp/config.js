@@ -41,7 +41,8 @@ var respecConfig = {
 		name: "Herbert Van de Sompel",
 		company: "SURF bv",
 		companyURL: "https://www.surf.nl/",
-		orcid: "0000-0002-0715-6126"
+		orcid: "0000-0002-0715-6126",
+        w3cid:  44835
 	}
 ],
     otherLinks: [{
