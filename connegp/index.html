@@ -395,7 +395,7 @@ Preference-Applied: profile="urn:example:schema"
         These APIs provide for direct access to resource representations that conform to a particular view, to a
         particular format, or to a default view or format if either is unspecified or invalid. For example, using pyLDAPI, the
         available views and formats for representations of the address <a href="http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933">GAACT714845933</a>
-        can by seen by dereferencing <a href="http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933?_view=alternates">http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933<strong>?_view=alternates</strong></a>
+        can be seen by dereferencing <a href="http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933?_view=alternates">http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933<strong>?_view=alternates</strong></a>
         and the "ISO19160" <em>view</em> of that address in the RDF Turtle
         <em>format</em>, listed in the Alternates View, is available at <a href="http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933?_view=ISO19160&_format=text/turtle">http://linked.data.gov.au/dataset/gnaf/address/GAACT714845933<strong>?_view=ISO19160&amp;_format=text/turtle</strong></a>.
       </p>
@@ -733,7 +733,7 @@ Link: &lt;http://example.org/profile/x&gt;; rel=&quot;profile&quot;, \
         <p>
           When a resource is returned that conforms to two or more profiles that are not within the same profile hierarchy
           (i.e. the resource conforms to a set of profiles, but some of these are independent, not being specialised
-          profiles of others in the set), the server SHOULD indicate indicate conformance to each independent profile.
+          profiles of others in the set), the server SHOULD indicate conformance to each independent profile.
         </p>
         <p>
           For example, using the HTTP Headers Functional Profile,  a response from a server that conforms to both [[?GeoDCAT-AP]] and also [[?STATDCAT-AP]], given
@@ -1157,7 +1157,7 @@ Link:
           <h3>Token mappings</h3>
           <p>
             If an HTTP <a>server</a> wishes to allow a <a>client</a> to identify a <a>profile</a> via a <a>token</a>,
-            in addition to the mandatory identification of <a>profile</a>s via via URI, the <a>server</a>s SHOULD
+            in addition to the mandatory identification of <a>profile</a>s via URI, the <a>server</a>s SHOULD
             indicate for every supported token to which profile URI it corresponds.
             When implementing the HTTP Headers functional profile of this specification,
             a server MUST include a <code>Link</code> header ([[RFC8288]])
