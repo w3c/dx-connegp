@@ -1299,7 +1299,7 @@ Link: &lt;urn:example:profile:x&gt;; rel=&quot;profile&quot;
           To both allow for human-actionable content negotiation by profile and also to show how mechanics similar to
           existing systems might fulfill all aspects of this specification's Abstract Model, this section shows a Query
           String Argument (QSA) functional profile of the Abstract Model. This functional profile is functionally equivalent to the
-          HTTP Hedaers functional profile in that all required functions of the Abstract Model are supported however it is not mutually
+          HTTP Headers functional profile in that all required functions of the Abstract Model are supported however it is not mutually
           exclusive of the HTTP, or any other, functional profile: an implementation of this specification may
           be conformant to multiple functional profiles of it to implement content negotiation by profile functionality
           in multiple environments or in different ways within the same environment.
@@ -1734,7 +1734,7 @@ Link:
         <p>
           While the Link header in <a href="#eg-qsa-keydiscovery"></a> above communicates all the information that a <strong>list profiles</strong> request
           does, it is not visible directly in a web browser. <a href="#eg-list-profiles-mediatype"></a> shows a
-          requests/response pair that include equivalent Link header and HTTP body information listing profiles, the
+          request/response pair that includes equivalent Link header and HTTP body information listing profiles, the
           latter of which is visible in a browser but a client formulating this request is dependent on it knowing
           that the QSA key/value pair <code>_profile=alt</code> is used to trigger this response as opposed to the
           server's default resource representation.
